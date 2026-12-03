@@ -25,6 +25,20 @@
   {
     "id": 2,
     "dateImage": "https://raw.githubusercontent.com/Absheron-Career-Portal/WEBSITE/b2d2fafaefad0db14296c97b360e559713dbc984/frontend/src/assets/svg/calendar.svg",
+    "date": "3 Dekabr, 2026",
+    "expireDate": "3 Yanvar, 2027",
+    "location": "Bakı, Azərbaycan",
+    "type": "Tam iş günü",
+    "typeImage": "https://raw.githubusercontent.com/Absheron-Career-Portal/WEBSITE/b2d2fafaefad0db14296c97b360e559713dbc984/frontend/src/assets/svg/suitcase.svg",
+    "view": 0,
+    "title": "İnzibatiləşdirmə üzrə kiçik mütəxəssis",
+    "description": "../docs/JRAdministrativeSpecialist.txt",
+    "isVisible": true,
+    "link": ""
+  },
+  {
+    "id": 3,
+    "dateImage": "https://raw.githubusercontent.com/Absheron-Career-Portal/WEBSITE/b2d2fafaefad0db14296c97b360e559713dbc984/frontend/src/assets/svg/calendar.svg",
     "date": "21 Oktyabr, 2026",
     "expireDate": "21 Noyabr, 2026",
     "location": "Bakı, Azərbaycan",
@@ -37,7 +51,7 @@
     "link": ""
   },
   {
-    "id": 3,
+    "id": 4,
     "dateImage": "https://raw.githubusercontent.com/Absheron-Career-Portal/WEBSITE/b2d2fafaefad0db14296c97b360e559713dbc984/frontend/src/assets/svg/calendar.svg",
     "date": "19 Oktyabr, 2026",
     "expireDate": "19 Noyabr, 2026",
@@ -51,7 +65,7 @@
     "link": ""
   },
   {
-    "id": 4,
+    "id": 5,
     "dateImage": "https://raw.githubusercontent.com/Absheron-Career-Portal/WEBSITE/b2d2fafaefad0db14296c97b360e559713dbc984/frontend/src/assets/svg/calendar.svg",
     "date": "19 Oktyabr, 2026",
     "expireDate": "19 Noyabr, 2026",
@@ -61,20 +75,6 @@
     "view": 0,
     "title": "Fəhlə",
     "description": "../docs/fehle.txt",
-    "isVisible": true,
-    "link": ""
-  },
-  {
-    "id": 5,
-    "dateImage": "https://raw.githubusercontent.com/Absheron-Career-Portal/WEBSITE/b2d2fafaefad0db14296c97b360e559713dbc984/frontend/src/assets/svg/calendar.svg",
-    "date": "3 Dekabr, 2026",
-    "expireDate": "3 Yanvar, 2027",
-    "location": "Bakı, Azərbaycan",
-    "type": "Tam iş günü",
-    "typeImage": "https://raw.githubusercontent.com/Absheron-Career-Portal/WEBSITE/b2d2fafaefad0db14296c97b360e559713dbc984/frontend/src/assets/svg/suitcase.svg",
-    "view": 0,
-    "title": "İnzibatiləşdirmə üzrə kiçik mütəxəssis",
-    "description": "../docs/JRAdministrativeSpecialist.txt",
     "isVisible": true,
     "link": ""
   },
