@@ -31,8 +31,8 @@
     "type": "Tam iş günü",
     "typeImage": "https://raw.githubusercontent.com/Absheron-Career-Portal/WEBSITE/b2d2fafaefad0db14296c97b360e559713dbc984/frontend/src/assets/svg/suitcase.svg",
     "view": 0,
-    "title": "İnzibatiləşdirmə üzrə kiçik mütəxəssis",
-    "description": "../docs/JRAdministrativeSpecialist.txt",
+    "title": "Sənədlərlə iş üzrə mütəxəssis",
+    "description": "../docs/senedlerleisuzrekicikmutexessis.txt",
     "isVisible": true,
     "link": ""
   },
@@ -45,8 +45,8 @@
     "type": "Tam iş günü",
     "typeImage": "https://raw.githubusercontent.com/Absheron-Career-Portal/WEBSITE/b2d2fafaefad0db14296c97b360e559713dbc984/frontend/src/assets/svg/suitcase.svg",
     "view": 0,
-    "title": "Sənədlərlə iş üzrə mütəxəssis",
-    "description": "../docs/senedlerleisuzrekicikmutexessis.txt",
+    "title": "İnzibatiləşdirmə üzrə kiçik mütəxəssis",
+    "description": "../docs/JRAdministrativeSpecialist.txt",
     "isVisible": true,
     "link": ""
   },
